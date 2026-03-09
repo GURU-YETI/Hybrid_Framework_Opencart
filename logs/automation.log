@@ -1,0 +1,47 @@
+2026-03-09 07:18:30 INFO  Utils:112 - [TestNG] Running:
+  G:\Selenium WebDriver\Hybrid_Framework_Opencart\master.xml
+
+2026-03-09 07:19:15 INFO  Utils:112 - [TestNG] Running:
+  G:\Selenium WebDriver\Hybrid_Framework_Opencart\master.xml
+
+2026-03-09 07:20:42 INFO  Utils:112 - [TestNG] Running:
+  G:\Selenium WebDriver\Hybrid_Framework_Opencart\master.xml
+
+2026-03-09 07:20:53 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-03-09 07:20:53 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-03-09 07:20:54 INFO  TC_001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-03-09 07:20:54 INFO  TC_001_AccountRegistrationTest:28 - Providing customer details...
+2026-03-09 07:20:55 ERROR TC_001_AccountRegistrationTest:51 - Test failed:Keys to send should be a not null CharSequence
+2026-03-09 07:20:55 INFO  TC_001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-03-09 07:21:00 INFO  TC_002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-03-09 07:21:00 INFO  TC_002_LoginTest:24 - clicked on myaccount link on the home page..
+2026-03-09 07:21:01 INFO  TC_002_LoginTest:26 - clicked on login link under myaccount..
+2026-03-09 07:21:01 INFO  TC_002_LoginTest:30 - Entering valid email and password..
+2026-03-09 07:21:01 INFO  TC_002_LoginTest:34 - clicked on ligin button..
+2026-03-09 07:21:03 INFO  TC_002_LoginTest:48 - **** Finished TC_002_LoginTest  ****
+2026-03-09 07:21:10 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-03-09 07:21:22 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-03-09 07:21:26 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-03-09 07:21:30 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-03-09 07:21:42 INFO  TC_003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2026-03-09 07:21:42 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-03-09 07:21:45 INFO  TC_003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2026-03-09 07:22:19 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-03-09 07:22:19 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-03-09 07:22:20 INFO  TC_001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-03-09 07:22:20 INFO  TC_001_AccountRegistrationTest:28 - Providing customer details...
+2026-03-09 07:22:21 ERROR TC_001_AccountRegistrationTest:51 - Test failed:Keys to send should be a not null CharSequence
+2026-03-09 07:22:21 INFO  TC_001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-03-09 07:22:25 INFO  TC_002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-03-09 07:22:25 INFO  TC_002_LoginTest:24 - clicked on myaccount link on the home page..
+2026-03-09 07:22:25 INFO  TC_002_LoginTest:26 - clicked on login link under myaccount..
+2026-03-09 07:22:25 INFO  TC_002_LoginTest:30 - Entering valid email and password..
+2026-03-09 07:22:26 INFO  TC_002_LoginTest:34 - clicked on ligin button..
+2026-03-09 07:22:27 INFO  TC_002_LoginTest:48 - **** Finished TC_002_LoginTest  ****
+2026-03-09 07:22:33 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-03-09 07:22:46 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-03-09 07:22:49 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-03-09 07:22:52 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-03-09 07:23:04 INFO  TC_003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2026-03-09 07:23:04 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-03-09 07:23:07 INFO  TC_003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****

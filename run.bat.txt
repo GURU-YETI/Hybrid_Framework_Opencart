@@ -1,0 +1,2 @@
+cd G:\Selenium WebDriver\Hybrid_Framework_Opencart
+mvn test
